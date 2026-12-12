@@ -1,14 +1,28 @@
 Name
+
 Directory Number
+
 Directory Description
-Blue Tent Memo
-Floorplan image(s)
-Color
-Effect
-Cost
-Type
-Rarity
-Drafting Notes
-Contents
-Discussion
+
 Screenshot Gallery
+
+Blue Tent Memo
+
+Floorplan image(s)
+
+Color
+
+Effect
+
+Cost
+
+Type
+
+Rarity
+
+Drafting Notes
+
+Contents
+
+Discussion
+
